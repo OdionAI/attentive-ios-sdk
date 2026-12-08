@@ -17,6 +17,7 @@ import _Concurrency
 import _StringProcessing
 import _SwiftConcurrencyShims
 import _WebKit_SwiftUI
+import os
 public enum AttentiveAppearance : Swift::Sendable {
   case system
   case light
