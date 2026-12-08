@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "version": "0.1.16",
+  "version": "0.1.17",
   "status": "stable",
   "packageURL": "https://github.com/OdionAI/attentive-ios-sdk.git",
-  "releaseURL": "https://github.com/OdionAI/attentive-ios-sdk/releases/tag/0.1.16",
+  "releaseURL": "https://github.com/OdionAI/attentive-ios-sdk/releases/tag/0.1.17",
   "minimumIOS": "16.0",
   "uiMinimumIOS": "17.0",
   "swiftToolsVersion": "6.1",
@@ -12,8 +12,8 @@
     "swift": "Apple Swift version 6.4.2 (swiftlang-6.4.2.1.9 clang-2100.4.1.1)\nTarget: arm64-apple-macosx27.3.0"
   },
   "archive": {
-    "name": "attentive-ios-sdk-0.1.16.zip",
-    "url": "https://github.com/OdionAI/attentive-ios-sdk/releases/download/0.1.16/attentive-ios-sdk-0.1.16.zip",
-    "sha256": "e3334044d590043599ed70b6d1d4c94948e0475ed73aa873266366ce2abc51b9"
+    "name": "attentive-ios-sdk-0.1.17.zip",
+    "url": "https://github.com/OdionAI/attentive-ios-sdk/releases/download/0.1.17/attentive-ios-sdk-0.1.17.zip",
+    "sha256": "6a5e8addbed26977d96c842388a8fd93e219f0d91819bf592611038bfe4d9ede"
   }
 }
