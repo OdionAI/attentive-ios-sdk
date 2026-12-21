@@ -6,7 +6,7 @@
 	<dict>
 		<key>AttentiveVoice_AttentiveRTC.bundle/Info.plist</key>
 		<data>
-		nrWwC9T3IreqebL/IrXL4sWjR3k=
+		CJxR4C1/ri8fJrtz2nNZMD53p5w=
 		</data>
 		<key>AttentiveVoice_AttentiveRTC.bundle/PrivacyInfo.xcprivacy</key>
 		<data>
@@ -42,15 +42,15 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		WutZLI3XgxUTX7IFN0maevwcf/c=
+		5lZAkFWnj3RlzZQ+otvQUHh1kuw=
 		</data>
 		<key>Modules/AttentiveVoice.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<data>
-		w7IQD4JpoXIPkeGwqR7VmVZV6Ss=
+		bGpTkmEvv+sfWOnMaltckw+HzjE=
 		</data>
 		<key>SwiftProtobuf_SwiftProtobuf.bundle/Info.plist</key>
 		<data>
-		yqKxEigc4gtEYqQjdNn+YZ132Ew=
+		yiLifQPM+ujFpv9/8qhW+FkDwxU=
 		</data>
 		<key>SwiftProtobuf_SwiftProtobuf.bundle/PrivacyInfo.xcprivacy</key>
 		<data>
@@ -63,7 +63,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			R7PXSsyNYn2Dyfs2dv+1OAN4iCOy9kq99C1fvu4bk8M=
+			o+4RYDYDjaaBReskh3J5SlhkXM1kJyVM1K95MV414Go=
 			</data>
 		</dict>
 		<key>AttentiveVoice_AttentiveRTC.bundle/PrivacyInfo.xcprivacy</key>
@@ -126,14 +126,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			MPlPxsyCmqWtolTWqC1xSn2jFQmEGTBUbAySGub1WUk=
+			1ZYSNsXz4cYhVaT99dKV3vgz/NtJj7bdXjw4PHHcZe0=
 			</data>
 		</dict>
 		<key>SwiftProtobuf_SwiftProtobuf.bundle/Info.plist</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			8j0Mj/AYQNowaama/E+ti8tpgw1jSqY7ugVED8Yw3V8=
+			5Cz/ZC8m0thwCj4TZniY/jj4yqiPT/vfqvqbR4nrvFU=
 			</data>
 		</dict>
 		<key>SwiftProtobuf_SwiftProtobuf.bundle/PrivacyInfo.xcprivacy</key>

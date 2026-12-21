@@ -6,7 +6,7 @@
 	<dict>
 		<key>AttentiveVoice_AttentiveRTC.bundle/Info.plist</key>
 		<data>
-		fH7moy/7wZcMOh+yziW70JMGLY0=
+		FBVta5AAQupVFiy6EwNLtchyh7s=
 		</data>
 		<key>AttentiveVoice_AttentiveRTC.bundle/PrivacyInfo.xcprivacy</key>
 		<data>
@@ -42,19 +42,19 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		vku1gbjKmXFjW7g+D+k9fHAVZxM=
+		hu1vv6qPIeLerhC6SM+unfCLRwQ=
 		</data>
 		<key>Modules/AttentiveVoice.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		WYa5U+vXhH9/Y4LxRXoBwr+LIKM=
+		v/hBUEEMhiDLL0C715uKPubfzHk=
 		</data>
 		<key>Modules/AttentiveVoice.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		dvwBDUj/pm1qyEIz99md3Gi2XnQ=
+		04ATgky4/WbG280wMbdr6bHR/XU=
 		</data>
 		<key>SwiftProtobuf_SwiftProtobuf.bundle/Info.plist</key>
 		<data>
-		b3hKfsaCy7yEP6IkROdiitcCO/k=
+		NI8AMat5pLfzKoELRrrtKHCx+Wk=
 		</data>
 		<key>SwiftProtobuf_SwiftProtobuf.bundle/PrivacyInfo.xcprivacy</key>
 		<data>
@@ -67,7 +67,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			bRWF18L7Chtzjrsk0QJz4OjfO6pLFtt6qxSISz1q2CU=
+			JZXRzxc/1g3f3P4anRP8itAL3b4J1SjhZdk+oF8JX1A=
 			</data>
 		</dict>
 		<key>AttentiveVoice_AttentiveRTC.bundle/PrivacyInfo.xcprivacy</key>
@@ -130,21 +130,21 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			dvl85HWcTOyN6jmhGy8MtPNr+VGNO/Mj/T2eIZRgGLk=
+			O9OGwQkZFK/OFwNTjPyH+BF37rCVeFWuf+eh3COZvxs=
 			</data>
 		</dict>
 		<key>Modules/AttentiveVoice.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			HG/elhT6YGg+dUOf7BtIhTVlgM+K9hgvKJA7ndIuZY0=
+			GCXyT5/DFkZfc8ZCFzDys7rdhgLPHyoimanhvoJGdCo=
 			</data>
 		</dict>
 		<key>SwiftProtobuf_SwiftProtobuf.bundle/Info.plist</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			UvFfurYtttl8uussGq/QOLT8YEvIHp6mR9riM2/w61A=
+			yqRNklNV1/IG5TOBrZQrdA3MczFqFH179NWl9tHXG2M=
 			</data>
 		</dict>
 		<key>SwiftProtobuf_SwiftProtobuf.bundle/PrivacyInfo.xcprivacy</key>

@@ -6,11 +6,11 @@
 	<dict>
 		<key>AttentiveVoiceUI_AttentiveVoiceUI.bundle/Assets.car</key>
 		<data>
-		r4F/nk+ecHBc1Q/KiX2g6NnOlbk=
+		j5V0ppK5X85FXQjhF/D+fRkHOmA=
 		</data>
 		<key>AttentiveVoiceUI_AttentiveVoiceUI.bundle/Info.plist</key>
 		<data>
-		v+P6vkUsULZhLa3H1lTsP7Wx+Wg=
+		94AymNV2Npq0vEYoJgRWlKi11Bs=
 		</data>
 		<key>AttentiveVoiceUI_AttentiveVoiceUI.bundle/blue-circle.js</key>
 		<data>
@@ -22,15 +22,15 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		IzHf+c/3P1ArLLYlMFbnG+juzcM=
+		1src1n0XTmuDMzJhyuQWZFnJCMg=
 		</data>
 		<key>Modules/AttentiveVoiceUI.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		Jvw8xJPUm2iUF3fz5ElwCREZX3Q=
+		/vBubkswn3SOEAS6OxqJCCvYIXg=
 		</data>
 		<key>Modules/AttentiveVoiceUI.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		rn4cVyAegSLBqdfB6Cn7UJt4hwE=
+		rVBu6zSDY3dKoNJkznjlc239Qsk=
 		</data>
 	</dict>
 	<key>files2</key>
@@ -39,14 +39,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			6T+noJzzLfZWapuj1F6JRKTvOUm0yGUoD9xqhnBb66A=
+			06DPm+DU1KnCQELiZojlo1CF+AOlYyMaYSIqpcFkPtI=
 			</data>
 		</dict>
 		<key>AttentiveVoiceUI_AttentiveVoiceUI.bundle/Info.plist</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			tt2VGYEJCX4FShZ6qLSYil/r5+2jtitR3qBalAyV3wk=
+			bO/2LU5l608KmLHQCe9T7jZsLa+5+ZGA91ySOOOEVyY=
 			</data>
 		</dict>
 		<key>AttentiveVoiceUI_AttentiveVoiceUI.bundle/blue-circle.js</key>
@@ -67,14 +67,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			4glgtHnh4E9AzKAr2eMiZ6WTbpPbO0ONdN6XXvQUBhk=
+			nyyXNO+yYyMFHsUhKSfomZGPmQb34J/yXXgYA/sz/T8=
 			</data>
 		</dict>
 		<key>Modules/AttentiveVoiceUI.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Fkzd3GY13IcrvE4MrUWLHNa6MQPZkuEweS/buPNGwC4=
+			aYKucC94e8t2Uv63qOOfcilhl2BYyx7//JlhstQysik=
 			</data>
 		</dict>
 	</dict>
